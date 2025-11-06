@@ -1,0 +1,87 @@
+/* style.css*/
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+}
+
+.sidebar {
+    width: 220px;
+    background-color: darkred;
+    color: whitesmoke;
+    height: 100vh;
+    padding-top: 20px;
+    position: fixed;
+    transition: 0.3s; /* animasi saat sembunyi/tampil */
+}
+.sidebar a {
+    display: block;
+    color: aliceblue;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+.sidebar a:hover {
+    background-color: darkred;
+
+}
+
+.sidebar a:hover {
+    background-color: rgb(240, 212, 0); /*efek hover merah seperti yt*/
+}
+.sidebar i {
+    margin-right: 8px;
+    color: rgb(224, 176, 3); /*warna ikon yt*/
+
+}
+
+.sidebar {
+    width: 220px;
+    background-color: rgb(222, 159, 76);
+    color: rgb(0, 4, 7);
+    height: 100vh;
+    padding: 20px;
+    position: fixed;
+    overflow: auto; /* biar bisa discroll kalo banyak foto*/
+}
+
+.sidebar h2, .sidebar h3 {
+    color: brown;
+    margin-top: 0;
+
+.sidebar a {
+        display: block;
+        color: rgb(27, 15, 15);
+        padding: 10px;
+        text-decoration: none;
+    }
+    .sidebar a:hover {
+        background-color: rgb(28, 20, 8);
+    }
+/*tampilan galeri*/
+.gallery {
+    margin-top: auto 10px;
+}
+.gallery img {
+    width: 10%; /* biar meneysuaikan sidebar */
+    height: 80px;  
+    border-radius: 8px; /* sudut melengkung*/
+    margin-bottom: 10px; /* jarak antar gambar*/
+    transition: 0.3s;
+}
+.gallery img:hover {
+    transform:  scale(1.05); /* efek zoom dihover*/
+}
+}
+.main-content {
+    margin-left: 220px;
+    padding: 20px;
+    flex: 1;
+    transition: margin-left 0.3s;
+}
+/*saat sidebar disembunyikan*/
+.hide-sidebar {
+    transform: translateX(-220px);
+}
+.hide-sidebar + .main-content {
+    margin-left: 0;
+}
